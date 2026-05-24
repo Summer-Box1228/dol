@@ -22,39 +22,39 @@ prepare_package = "prepare_package"
 
 [github]
 # GitHub 发布配置
-owner = "sakarie9"
-repo = "DoL-Lyra"
+owner = "Summer-Box1228"
+repo = "dol"
 
 # APK 包名替换规则
 [[apk.replacements]]
 file = "AndroidManifest.xml"
 pattern = '"com.vrelnir.dol"'
-replacement = '"com.vrelnir.dol.lyra"'
+replacement = '"com.vrelnir.dol.lyra.au-f"'
 
 [[apk.replacements]]
 file = "AndroidManifest.xml"
 pattern = '"com.vrelnir.dol_debug"'
-replacement = '"com.vrelnir.dol.lyra"'
+replacement = '"com.vrelnir.dol.lyra.au-f"'
 
 [[apk.replacements]]
 file = "AndroidManifest.xml"
 pattern = '"com.vrelnir.dol.androidx-startup"'
-replacement = '"com.vrelnir.dol.lyra.androidx-startup"'
+replacement = '"com.vrelnir.dol.lyra.au-f.androidx-startup"'
 
 [[apk.replacements]]
 file = "AndroidManifest.xml"
 pattern = '"com.vrelnir.dol_debug.androidx-startup"'
-replacement = '"com.vrelnir.dol.lyra.androidx-startup"'
+replacement = '"com.vrelnir.dol.lyra.au-f.androidx-startup"'
 
 [[apk.replacements]]
 file = "res/values/strings.xml"
 pattern = "DoL"
-replacement = "DoL Lyra"
+replacement = "DoL Lyra AU-F"
 
 [[apk.replacements]]
 file = "res/values/strings.xml"
 pattern = "Degrees of Lewdity"
-replacement = "DoL Lyra"
+replacement = "DoL Lyra AU-F"
 
 [[apk.replacements]]
 file = "assets/www/index.html"
