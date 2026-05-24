@@ -45,7 +45,7 @@ jobs:
           path: output/*
 
       - name: unzip
-        run: unzip output/DoL-*-au-f-ucb*
+        run: unzip -qq output/DoL-*-au-f-ucb*
 
       - name: upload pages
         uses: actions/upload-pages-artifact@v3
